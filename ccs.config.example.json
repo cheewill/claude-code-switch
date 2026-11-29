@@ -1,0 +1,19 @@
+{
+  "host": "127.0.0.1",
+  "port": 8787,
+  "upstream": {
+    "baseUrl": "https://token-plan.maas.qianwenai.com/apps/anthropic",
+    "apiKey": "sk-替换成你的-API-Key",
+    "auth": "both",
+    "headers": {},
+    "idleTimeoutMs": 600000
+  },
+  "models": {
+    "sonnet": "deepseek-v4.1-flash-1017",
+    "opus": "qwen3.8-flash",
+    "fable": "deepseek-v4.1-flash-1017",
+    "haiku": "deepseek-v4.1-flash-1017",
+    "default": "",
+    "exact": {}
+  }
+}

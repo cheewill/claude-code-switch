@@ -1,0 +1,17 @@
+{
+  "name": "claude-code-switch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "本地 Anthropic 兼容代理：把 Claude Code 的模型请求映射到真实模型",
+  "type": "module",
+  "bin": {
+    "ccs": "./bin/ccs.mjs"
+  },
+  "scripts": {
+    "start": "node bin/ccs.mjs run",
+    "test": "node test/smoke.mjs && node test/regression.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

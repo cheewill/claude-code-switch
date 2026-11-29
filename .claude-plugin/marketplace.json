@@ -1,0 +1,13 @@
+{
+  "name": "claude-code-switch-marketplace",
+  "owner": {
+    "name": "cheewill"
+  },
+  "plugins": [
+    {
+      "name": "claude-code-switch",
+      "source": "./",
+      "description": "本地 Anthropic 兼容代理：把 Claude Code 的模型请求映射到真实模型"
+    }
+  ]
+}

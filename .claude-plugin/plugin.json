@@ -1,0 +1,9 @@
+{
+  "name": "claude-code-switch",
+  "version": "0.1.0",
+  "description": "本地 Anthropic 兼容代理：监听 127.0.0.1，把 Claude Code 的模型请求按档位映射到真实模型并转发到上游网关",
+  "author": {
+    "name": "cheewill"
+  },
+  "license": "MIT"
+}
